@@ -5,11 +5,11 @@
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/zernico/motion-solid.git",
+        "url": "git+https://github.com/byzeni/motion-solid.git",
         "directory": "packages/motion-solid"
     },
-    "homepage": "https://github.com/zernico/motion-solid#readme",
-    "bugs": "https://github.com/zernico/motion-solid/issues",
+    "homepage": "https://github.com/byzeni/motion-solid#readme",
+    "bugs": "https://github.com/byzeni/motion-solid/issues",
     "keywords": [
         "solid",
         "solidjs",

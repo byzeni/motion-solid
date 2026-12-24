@@ -14,8 +14,8 @@ metadata:
     library_version: "0.1.0"
     framework: solid
 sources:
-    - zernico/motion-solid:packages/motion-solid/src
-    - zernico/motion-solid:docs/src/content
+    - byzeni/motion-solid:packages/motion-solid/src
+    - byzeni/motion-solid:docs/src/content
 ---
 
 # motion-solid (`@motion-s/solid`)
