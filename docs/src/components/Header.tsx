@@ -18,7 +18,7 @@ export function Header() {
             Docs
           </Link>
           <a
-            href="https://github.com/zernico/motion-solid"
+            href="https://github.com/byzeni/motion-solid"
             class="hover:text-fg"
           >
             GitHub

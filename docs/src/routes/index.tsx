@@ -63,7 +63,7 @@ export const Route = createFileRoute("/")({
               Get started
             </Link>
             <a
-              href="https://github.com/zernico/motion-solid"
+              href="https://github.com/byzeni/motion-solid"
               class="rounded-full border border-border px-5 py-2.5 font-medium hover:bg-surface"
             >
               GitHub
